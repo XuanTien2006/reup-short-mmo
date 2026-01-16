@@ -1,42 +1,17 @@
 PHẦN 1: CHẠY TRÊN WINDOWS
-Trên Windows, quan trọng nhất là cài Python và chọn đúng ô "Add to PATH" để gõ lệnh được trong CMD.
 
 Bước 1: Cài đặt Python (Nếu chưa có)
 
 Tải Python tại: python.org/downloads
 
-Chạy file cài đặt.
-
-QUAN TRỌNG: Ở màn hình đầu tiên, bạn phải tích vào ô vuông "Add Python to PATH" ở dưới cùng rồi mới bấm Install Now.
-
-Bước 2: Cài thư viện
-
-Mở CMD (Bấm phím Windows, gõ "cmd", chọn Command Prompt).
-
-Copy và dán lệnh sau để cài tất cả thư viện cần thiết (bao gồm cả numpy cho hiệu ứng mờ):
-
-DOS
-
 pip install yt-dlp moviepy numpy pillow requests
-(Đợi nó chạy dòng chữ trắng đến khi xong).
 
 Bước 3: Chạy Tool
 
-Lưu đoạn code Python (bản mới nhất có chỉnh tỉ lệ và mờ) vào file, ví dụ tên là tool.py.
-
-Tại thư mục chứa file đó, bấm chuột phải vào khoảng trắng, chọn Open Terminal here (hoặc gõ cmd vào thanh địa chỉ thư mục).
-
-Gõ lệnh:
-
-DOS
-
 python tool.py
 PHẦN 2: CHẠY TRÊN LINUX (Ubuntu, Kali, Mint...)
-Trên Linux, Python thường có sẵn, nhưng thư viện giao diện (tkinter) thì KHÔNG có sẵn, bạn phải cài thủ công, nếu không sẽ báo lỗi ModuleNotFoundError: No module named 'tkinter'.
 
-Bước 1: Cài đặt các gói hệ thống cần thiết Mở Terminal (Ctrl+Alt+T) và chạy lệnh cập nhật, sau đó cài pip và tkinter:
-
-Bash
+Bước 1: Cài đặt các gói hệ thống cần thiết Mở Terminalvà chạy lệnh cập nhật, sau đó cài pip và tkinter:
 
 sudo apt update
 sudo apt install python3-pip python3-tk -y
@@ -44,17 +19,12 @@ sudo apt install python3-pip python3-tk -y
 
 Bước 2: Cài thư viện Python Sau khi cài xong bước 1, chạy lệnh này để cài các thư viện xử lý video:
 
-Bash
 
 pip3 install yt-dlp moviepy numpy pillow requests
-Lưu ý: Một số bản Linux mới (như Ubuntu 24.04) có thể bắt bạn dùng môi trường ảo (venv). Nếu lệnh trên báo lỗi "externally-managed-environment", hãy chạy lệnh này thay thế:
 
-Bash
 
 pip3 install yt-dlp moviepy numpy pillow requests --break-system-packages
 Bước 3: Chạy Tool Di chuyển đến nơi bạn lưu file code (ví dụ file tool.py nằm ở Desktop):
-
-Bash
 
 cd ~/Desktop
 python3 tool.py
